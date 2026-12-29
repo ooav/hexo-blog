@@ -1,7 +1,6 @@
 #page-header { background-size: cover !important; background-repeat: no-repeat !important; background-position: center !important; }
 html, body { overflow-x: hidden !important; max-width: 100% !important; }
-#page-header.full_page { height: 60vh !important; }
-@media (max-width: 1200px) {
+@media (max-width: 1024px) {
   #page-header.full_page { height: 45vh !important; }
   #site-title { font-size: 1.8em !important; }
 }
