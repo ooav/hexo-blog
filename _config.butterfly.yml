@@ -640,6 +640,7 @@ twikoo:
   # Use Twikoo visitor count as the page view count
   visitor: false
   option:
+  js: https://cdn.jsdelivr.net/npm/twikoo@2.0.23/dist/twikoo.min.js
 
 # Giscus
 # https://giscus.app/
