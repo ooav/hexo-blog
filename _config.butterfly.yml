@@ -55,7 +55,7 @@ social:
 # Image Settings
 # --------------------------------------
 
-favicon: /img/favicon.png
+favicon: /img/avatar.jpg
 
 avatar:
   img: /img/avatar.jpg
@@ -104,7 +104,7 @@ cover:
   archives_enable: true
   # When cover is not set, the default cover is displayed
   default_cover:
-    # - xxx.jpg
+    - https://cdn.igloria.cc/banner.webp
 
 # Replace Broken Images
 error_img:
@@ -147,7 +147,7 @@ post_meta:
 # The position of site info, eg: 300px/300em/300rem/10%
 index_site_info_top:
 # The height of top_img, eg: 300px/300em/300rem
-index_top_img_height: 60vh
+index_top_img_height: 100vh
 
 # The subtitle on homepage
 subtitle:
