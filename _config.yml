@@ -112,3 +112,14 @@ search:
   field: post
   content: true
   format: striptags
+
+blogsclub-push:
+  status: true
+  PushID: BC2612NQ646LV4VAMZ
+  PushKey: __BLOGSCLUB_PUSHKEY__
+  posts: 5
+
+
+
+
+
