@@ -9,3 +9,4 @@ html, body { overflow-x: hidden !important; max-width: 100% !important; }
 html, body { scrollbar-width: none; -ms-overflow-style: none; }
 * { scrollbar-width: none; -ms-overflow-style: none; }
 ::-webkit-scrollbar { width: 0 !important; height: 0 !important; display: none !important; }
+#page-header { background-attachment: fixed !important; }
