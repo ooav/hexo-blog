@@ -11,9 +11,7 @@ html, body { scrollbar-width: none; -ms-overflow-style: none; }
 ::-webkit-scrollbar { width: 0 !important; height: 0 !important; display: none !important; }
 #page-header { background-attachment: scroll !important; }
 .recent-post-item { box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important; }
-#footer { background: transparent !important; color: #4c4948 !important; }
-#footer a { color: #4c4948 !important; }
-#footer { text-align: center !important; font-size: 0.85em !important; line-height: 2 !important; color: #6b6b6b !important; padding: 20px 12px !important; }
-#footer a { color: #6b6b6b !important; }
+#footer { background: transparent !important; text-align: center !important; font-size: 0.85em !important; line-height: 2 !important; padding: 20px 12px !important; }
 @media (max-width: 768px) { #footer { font-size: 0.8em !important; line-height: 1.9 !important; padding: 16px 10px !important; } }
-[data-theme="dark"] #footer, [data-theme="dark"] #footer a { color: #cccccc !important; }
+#footer, #footer a, #footer span { color: #555 !important; }
+[data-theme="dark"] #footer, [data-theme="dark"] #footer a, [data-theme="dark"] #footer span { color: #cccccc !important; }
