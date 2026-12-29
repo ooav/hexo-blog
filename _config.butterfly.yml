@@ -65,16 +65,16 @@ avatar:
 disable_top_img: false
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: https://cdn.igloria.cc/banner.webp
+default_top_img: https://t.mwm.moe/pc
 
 # The banner image of index page
-index_img: https://cdn.igloria.cc/banner.webp
+index_img: https://t.mwm.moe/pc
 
 # The banner image of archive page
-archive_img: https://cdn.igloria.cc/banner.webp
+archive_img: https://t.mwm.moe/pc
 
 # Note: tag page, not tags page
-tag_img: https://cdn.igloria.cc/banner.webp
+tag_img: https://t.mwm.moe/pc
 
 # The banner image of tag page, you can set the banner image for each tag
 # Format:
@@ -82,7 +82,7 @@ tag_img: https://cdn.igloria.cc/banner.webp
 tag_per_img:
 
 # Note: category page, not categories page
-category_img: https://cdn.igloria.cc/banner.webp
+category_img: https://t.mwm.moe/pc
 
 # The banner image of category page, you can set the banner image for each category
 # Format:
