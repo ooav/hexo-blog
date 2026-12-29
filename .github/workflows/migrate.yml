@@ -17,14 +17,10 @@ jobs:
           if [ ! -f "$SRC/package.json" ]; then INNER=$(find "$SRC" -maxdepth 2 -name package.json | head -1); if [ -n "$INNER" ]; then SRC=$(dirname "$INNER"); fi; fi
           echo "Source dir: $SRC"
           ls -la "$SRC"
+          rm -rf "$SRC/.github"
           cp -a "$SRC"/. .
           rm -f hexo-source.zip
           rm -rf node_modules public .deploy_git db.json
-          sed -i '/unzip -o hexo-source.zip/d' .github/workflows/pages.yml
-          sed -i '/working-directory: site/d' .github/workflows/pages.yml
-          sed -i 's|path: site/public|path: public|' .github/workflows/pages.yml
-          cat .github/workflows/pages.yml
-          rm -f .github/workflows/migrate.yml
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
