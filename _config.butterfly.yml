@@ -267,7 +267,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text: <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2025152562号-1</a><br><a href="https://blogs.quest" target="_blank" title="空间穿梭-随机访问BlogsClub成员博客"><img src="https://www.blogsclub.org/images/shuttle_14.svg" width="128"></a>
+  custom_text: <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2025152562号-1</a><br><div style="display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap"><a href="https://blogs.quest" target="_blank" title="空间穿梭-随机访问BlogsClub成员博客"><img src="https://www.blogsclub.org/images/shuttle_14.svg" width="128"></a><a href="https://www.blogsclub.org/rank.html" target="_blank"><img src="https://www.blogsclub.org/badge/blog.igloria.cc" style="height:60px!important" loading="lazy"></a></div>
 
 # --------------------------------------
 # Aside Settings
