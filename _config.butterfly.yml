@@ -635,7 +635,7 @@ facebook_comments:
 # Twikoo
 # https://github.com/imaegoo/twikoo
 twikoo:
-  envId: https://twikoo-gamma-orcin.vercel.app
+  envId: https://comment.igloria.cc
   region:
   # Use Twikoo visitor count as the page view count
   visitor: false
