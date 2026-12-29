@@ -267,7 +267,7 @@ footer:
   copyright:
     enable: true
     version: true
-  custom_text: <img src="/img/beian.png" alt="备案" style="width:16px;height:16px;vertical-align:-3px;margin-right:4px"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2025152562号-1</a><br><a href="https://blogs.quest" target="_blank" title="空间穿梭-随机访问BlogsClub成员博客"><img src="https://www.blogsclub.org/images/shuttle_14.svg" width="128"></a>
+  custom_text: <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">湘ICP备2025152562号-1</a><br><a href="https://blogs.quest" target="_blank" title="空间穿梭-随机访问BlogsClub成员博客"><img src="https://www.blogsclub.org/images/shuttle_14.svg" width="128"></a>
 
 # --------------------------------------
 # Aside Settings
