@@ -4,3 +4,8 @@ html, body { overflow-x: hidden !important; max-width: 100% !important; }
   #page-header.full_page { height: 70vh !important; }
   #site-title { font-size: 1.8em !important; }
 }
+
+/* 隐藏滚动条 */
+html, body { scrollbar-width: none; -ms-overflow-style: none; }
+* { scrollbar-width: none; -ms-overflow-style: none; }
+::-webkit-scrollbar { width: 0 !important; height: 0 !important; display: none !important; }
