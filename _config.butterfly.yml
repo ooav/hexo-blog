@@ -1141,7 +1141,7 @@ CDN:
     # snackbar:
     # snackbar_css:
     # translate:
-    # twikoo:
+    twikoo: https://cdn.jsdelivr.net/npm/twikoo@2.0.23/dist/twikoo.min.js
     # typed:
     # utils:
     # valine:
