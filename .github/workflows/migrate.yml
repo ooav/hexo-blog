@@ -1,0 +1,60 @@
+name: Migrate source out of zip
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  migrate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip source to repo root
+        run: |
+          set -e
+          mkdir -p /tmp/extracted
+          unzip -o hexo-source.zip -d /tmp/extracted
+          # If zip contains a single top folder with package.json, flatten it
+          SRC=/tmp/extracted
+          if [ ! -f "$SRC/package.json" ]; then
+            INNER=$(find "$SRC" -maxdepth 2 -name package.json | head -1)
+            if [ -n "$INNER" ]; then SRC=$(dirname "$INNER"); fi
+          fi
+          echo "Source dir: $SRC"
+          ls -la "$SRC"
+          cp -a "$SRC"/. .
+          rm -f hexo-source.zip
+          rm -rf node_modules public .deploy_git db.json
+          cat > .github/workflows/pages.yml <<'YAML'
+          name: Deploy Hexo to Pages
+          on:
+            push:
+              branches: [main]
+            workflow_dispatch:
+          permissions:
+            contents: read
+            pages: write
+            id-token: write
+          jobs:
+            deploy:
+              runs-on: ubuntu-latest
+              environment:
+                name: github-pages
+              steps:
+                - uses: actions/checkout@v4
+                - uses: actions/setup-node@v4
+                  with:
+                    node-version: 20
+                - run: npm install
+                - run: npx hexo generate
+                - uses: actions/upload-pages-artifact@v3
+                  with:
+                    path: public
+                - uses: actions/deploy-pages@v4
+          YAML
+          rm -f .github/workflows/migrate.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git status --short
+          git commit -m "unzip hexo source to repo root"
+          git push
