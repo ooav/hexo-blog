@@ -18,6 +18,9 @@ jobs:
         with:
           node-version: 20
       - run: npm install
+      - run: sed -i "s/__BLOGSCLUB_PUSHKEY__/$BLOGSCLUB_PUSHKEY/" _config.yml
+        env:
+          BLOGSCLUB_PUSHKEY: ${{ secrets.BLOGSCLUB_PUSHKEY }}
       - run: npx hexo generate
       - uses: actions/upload-pages-artifact@v3
         with:
