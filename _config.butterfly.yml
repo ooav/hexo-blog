@@ -290,11 +290,11 @@ aside:
     description:
     button:
       enable: true
-      icon: fab fa-github
-      text: Follow Me
-      link: https://github.com/xxxxxx
+      icon: fas fa-envelope
+      text: waicaoni@gmail.com
+      link: mailto:waicaoni@gmail.com
   card_announcement:
-    enable: true
+    enable: false
     content: This is my Blog
   card_recent_post:
     enable: true
