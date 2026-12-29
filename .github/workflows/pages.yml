@@ -14,15 +14,12 @@ jobs:
       name: github-pages
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o hexo-source.zip -d site
       - uses: actions/setup-node@v4
         with:
           node-version: 20
       - run: npm install
-        working-directory: site
       - run: npx hexo generate
-        working-directory: site
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site/public
+          path: public
       - uses: actions/deploy-pages@v4
