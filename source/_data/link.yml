@@ -1,0 +1,7 @@
+- class_name: 友情链接
+  class_desc: 欢迎交换友链，在评论区留下你的博客
+  link_list:
+    - name: 小化先森
+      link: https://www.xhuaxs.com
+      avatar: https://www.xhuaxs.com/favicon.jpg
+      descr: 一个平凡高中牲的博客

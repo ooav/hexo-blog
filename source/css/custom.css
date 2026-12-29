@@ -1,0 +1,6 @@
+#page-header { background-size: contain !important; background-repeat: no-repeat !important; background-position: center !important; background-color: #d7e6f2 !important; }
+@media (max-width: 768px) {
+  #page-header.full_page { height: 55vh !important; }
+  #site-title { font-size: 1.8em !important; }
+}
+html, body { overflow-x: hidden !important; max-width: 100% !important; }
