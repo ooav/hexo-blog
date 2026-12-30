@@ -1,0 +1,16 @@
+(function () {
+  var covers = [
+    'https://esaimg.cdn1.vip/i/6b34f7342ebdc_1798633268.webp',
+    'https://esaimg.cdn1.vip/i/6b34f73470a0c_1798633268.webp',
+    'https://esaimg.cdn1.vip/i/6b34f736d8a1d_1798633270.webp',
+    'https://esaimg.cdn1.vip/i/6b34f737b5ab7_1798633271.webp'
+  ];
+  var pick = covers[Math.floor(Math.random() * covers.length)];
+  function apply() {
+    var header = document.getElementById('page-header');
+    if (header) header.style.backgroundImage = 'url(' + pick + ')';
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', apply);
+  else apply();
+  document.addEventListener('pjax:complete', apply);
+})();
