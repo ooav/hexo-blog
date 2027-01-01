@@ -1,4 +1,4 @@
-- class_name: 友情链接
+- class_name: 个人
   class_desc: 欢迎交换友链，在评论区留下你的博客
   link_list:
     - name: 小化先森
@@ -7,5 +7,12 @@
       descr: 一个平凡高中牲的博客
     - name: WhiteBear
       link: https://whitebear.im/
-      avatar: https://whitebear.im/usr/uploads/2024/11/568223243.png
+      avatar: 'https://q1.qlogo.cn/g?b=qq&nk=1846405136&s=640'
       descr: I'm WhiteBear · 个人自留地
+- class_name: 聚合
+  class_desc: 博客聚合与发现平台
+  link_list:
+    - name: BlogsClub
+      link: https://www.blogsclub.org/
+      avatar: https://www.blogsclub.org/logo.png
+      descr: 博客俱乐部 · 发现有趣的独立博客
