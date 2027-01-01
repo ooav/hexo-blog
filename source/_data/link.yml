@@ -14,5 +14,5 @@
   link_list:
     - name: BlogsClub
       link: https://www.blogsclub.org/
-      avatar: https://www.blogsclub.org/logo.png
+      avatar: 'https://www.google.com/s2/favicons?domain=www.blogsclub.org&sz=128'
       descr: 博客俱乐部 · 发现有趣的独立博客
