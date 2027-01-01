@@ -47,3 +47,11 @@ comments: true
 <style>
 #article-container .flink a[href*='blogsclub.org'] .flink-item-icon{background:#fff}
 </style>
+<style>
+/* 点击/焦点时不显示蓝色高亮、边框或背景 */
+#article-container .flink .flink-list-item,#article-container .flink .flink-list-item *{-webkit-tap-highlight-color:transparent}
+#article-container .flink .flink-list-item:hover{border-color:rgba(128,128,128,.35)}
+#article-container .flink .flink-list-item:active,#article-container .flink .flink-list-item:focus,#article-container .flink .flink-list-item:focus-visible{background:var(--card-bg,#fff);border-color:rgba(128,128,128,.18);outline:none!important;box-shadow:0 2px 10px rgba(0,0,0,.04);color:inherit}
+#article-container .flink .flink-list-item:active .flink-item-name,#article-container .flink .flink-list-item:focus .flink-item-name,#article-container .flink .flink-list-item:hover .flink-item-name{color:inherit}
+[data-theme='dark'] #article-container .flink .flink-list-item:active,[data-theme='dark'] #article-container .flink .flink-list-item:focus,[data-theme='dark'] #article-container .flink .flink-list-item:focus-visible{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);box-shadow:none}
+</style>
