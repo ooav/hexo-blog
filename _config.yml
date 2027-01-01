@@ -117,3 +117,7 @@ search:
 # SEO: sitemap (hexo-generator-sitemap)
 sitemap:
  path: sitemap.xml
+# Search engine verification files
+skip_render:
+  - googlead8a9512533912ed.html
+  - BingSiteAuth.xml
