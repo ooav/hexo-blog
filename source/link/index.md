@@ -40,3 +40,7 @@ comments: true
 </div>
 
 <div class="link-apply">💡 <strong>申请友链：</strong>欢迎在评论区留下你的博客名称、地址、头像与简介；互换前请先添加本站哦。</div>
+<style>
+/* BlogsClub 为白色 Logo，需深色底衬托 */
+#article-container .flink a[href*='blogsclub.org'] .flink-item-icon{background:linear-gradient(135deg,#334155,#0f172a)}
+</style>
