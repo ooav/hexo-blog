@@ -43,3 +43,8 @@ comments: true
 </div>
 
 <div class="link-apply">💡 <strong>申请友链：</strong>欢迎在评论区留下你的博客名称、地址、头像与简介；互换前请先添加本站哦。</div>
+
+<style>
+/* 主题用 .flink-list-item:before 做整卡蓝色层，彻底禁用伪元素 */
+#article-container .flink .flink-list-item::before,#article-container .flink .flink-list-item::after,#article-container .flink .flink-list-item:hover::before,#article-container .flink .flink-list-item:hover::after,#article-container .flink .flink-list-item:active::before,#article-container .flink .flink-list-item:active::after,#article-container .flink .flink-list-item:focus::before,#article-container .flink .flink-list-item:focus::after,#article-container .flink .flink-list-item:focus-within::before,#article-container .flink .flink-list-item:focus-within::after,#article-container .flink .flink-list-item a::before,#article-container .flink .flink-list-item a::after{content:none!important;display:none!important;background:transparent!important;background-color:transparent!important;opacity:0!important;transform:none!important}
+</style>
