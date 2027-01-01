@@ -73,3 +73,11 @@ comments: true
 #article-container .flink .flink-list-item::-moz-selection,#article-container .flink .flink-list-item *::-moz-selection{background:transparent!important;color:inherit!important}
 [data-theme='dark'] #article-container .flink a.flink-list-item,[data-theme='dark'] #article-container .flink a.flink-list-item:hover,[data-theme='dark'] #article-container .flink a.flink-list-item:active,[data-theme='dark'] #article-container .flink a.flink-list-item:focus{background:rgba(255,255,255,.04)!important;background-color:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.12)!important}
 </style>
+
+<style>
+/* 卡片为 div.flink-list-item 包 a，覆盖 div 与内部链接所有状态 */
+#article-container .flink .flink-list-item,#article-container .flink .flink-list-item:hover,#article-container .flink .flink-list-item:active,#article-container .flink .flink-list-item:focus,#article-container .flink .flink-list-item:focus-within{background:var(--card-bg,#fff)!important;background-color:var(--card-bg,#fff)!important;border-color:rgba(128,128,128,.18)!important;outline:none!important;color:inherit!important}
+#article-container .flink .flink-list-item a,#article-container .flink .flink-list-item a:link,#article-container .flink .flink-list-item a:visited,#article-container .flink .flink-list-item a:hover,#article-container .flink .flink-list-item a:active,#article-container .flink .flink-list-item a:focus,#article-container .flink .flink-list-item a:focus-visible{background:transparent!important;background-color:transparent!important;outline:none!important;color:inherit!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent!important}
+#article-container .flink .flink-list-item:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.12)!important}
+[data-theme='dark'] #article-container .flink .flink-list-item,[data-theme='dark'] #article-container .flink .flink-list-item:hover,[data-theme='dark'] #article-container .flink .flink-list-item:active,[data-theme='dark'] #article-container .flink .flink-list-item:focus-within{background:rgba(255,255,255,.04)!important;background-color:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.12)!important}
+</style>
