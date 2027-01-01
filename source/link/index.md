@@ -63,3 +63,13 @@ comments: true
 #article-container .flink .flink-list-item:active .flink-item-name,#article-container .flink .flink-list-item:focus .flink-item-name,#article-container .flink .flink-list-item:hover .flink-item-name{color:inherit}
 [data-theme='dark'] #article-container .flink .flink-list-item:active,[data-theme='dark'] #article-container .flink .flink-list-item:focus,[data-theme='dark'] #article-container .flink .flink-list-item:focus-visible{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);box-shadow:none}
 </style>
+
+<style>
+/* 强力覆盖主题 flink 悬停/点击整卡变蓝，及长按选中、触摸高亮 */
+#article-container .flink a.flink-list-item,#article-container .flink a.flink-list-item:link,#article-container .flink a.flink-list-item:visited,#article-container .flink a.flink-list-item:hover,#article-container .flink a.flink-list-item:active,#article-container .flink a.flink-list-item:focus,#article-container .flink a.flink-list-item:focus-visible{background:var(--card-bg,#fff)!important;background-color:var(--card-bg,#fff)!important;border-color:rgba(128,128,128,.18)!important;outline:none!important;color:inherit!important;text-decoration:none!important;-webkit-tap-highlight-color:transparent!important}
+#article-container .flink a.flink-list-item:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.12)!important}
+#article-container .flink .flink-list-item *,#article-container .flink .flink-list-item:hover *,#article-container .flink .flink-list-item:active *,#article-container .flink .flink-list-item:focus *{background-color:transparent!important;color:inherit!important;outline:none!important;-webkit-tap-highlight-color:transparent!important;-webkit-touch-callout:none!important;-webkit-user-select:none!important;user-select:none!important}
+#article-container .flink .flink-list-item::selection,#article-container .flink .flink-list-item *::selection{background:transparent!important;color:inherit!important}
+#article-container .flink .flink-list-item::-moz-selection,#article-container .flink .flink-list-item *::-moz-selection{background:transparent!important;color:inherit!important}
+[data-theme='dark'] #article-container .flink a.flink-list-item,[data-theme='dark'] #article-container .flink a.flink-list-item:hover,[data-theme='dark'] #article-container .flink a.flink-list-item:active,[data-theme='dark'] #article-container .flink a.flink-list-item:focus{background:rgba(255,255,255,.04)!important;background-color:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.12)!important}
+</style>
