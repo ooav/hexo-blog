@@ -41,3 +41,7 @@ comments: true
 </div>
 
 > 申请友链：欢迎在评论区留下你的博客名称、地址、头像与简介；互换前请先添加本站哦。
+<style>
+/* WhiteBear 为白色透明 Logo，需深色底衬托 */
+#article-container .flink .flink-item-icon img[src*='whitebear.im']{background:linear-gradient(135deg,#334155,#0f172a);border-radius:10px}
+</style>
