@@ -5,8 +5,9 @@
 # Site
 title: 好难日记
 subtitle: 见过光就要把光反射出去——G.E.M. 邓紫棋
-description: ''
+description: '好难日记是彧曦的个人博客，记录生活随笔、阅读思考与日常感悟。见过光就要把光反射出去。'
 keywords:
+  '好难日记,彧曦,个人博客,生活随笔,阅读思考,日常感悟'
 author: 彧曦
 language: zh-CN
 timezone: ''
@@ -113,3 +114,6 @@ search:
   content: true
   format: striptags
 
+# SEO: sitemap (hexo-generator-sitemap)
+sitemap:
+ path: sitemap.xml
