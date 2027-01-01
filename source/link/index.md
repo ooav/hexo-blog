@@ -44,3 +44,6 @@ comments: true
 /* BlogsClub 为白色 Logo，需深色底衬托 */
 #article-container .flink a[href*='blogsclub.org'] .flink-item-icon{background:linear-gradient(135deg,#334155,#0f172a)}
 </style>
+<style>
+#article-container .flink a[href*='blogsclub.org'] .flink-item-icon{background:#fff}
+</style>
